@@ -25,25 +25,6 @@ I turn ambitious ideas into useful AI tools, thoughtful interfaces, and playful 
 
 </div>
 
-<div align="center">
-
-<img src="./assets/pinned-repos-motion.svg" alt="Six pinned repositories with distinct animations for the profile, CourseForge, portfolio, job gem grader, Toshit-Sai, and Greetly" />
-
-<table>
-  <tr>
-    <td><a href="https://github.com/ToshitSai/toshitsai">toshitsai ↗</a></td>
-    <td><a href="https://github.com/ToshitSai/courseforge-ai">courseforge-ai ↗</a></td>
-    <td><a href="https://github.com/ToshitSai/toshit-portfolio">toshit-portfolio ↗</a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/ToshitSai/job-gem-grader">job-gem-grader ↗</a></td>
-    <td><a href="https://github.com/ToshitSai/Toshit-Sai">Toshit-Sai ↗</a></td>
-    <td><a href="https://github.com/ToshitSai/greetly">greetly ↗</a></td>
-  </tr>
-</table>
-
-</div>
-
 ---
 
 <div align="center">
@@ -85,72 +66,56 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 
 <div align="center">
 
-**02 / THE WORKSHOP**
+**02 / THE PINNED REPOSITORIES**
 
 </div>
 
-<h2><img src="./assets/heading-workshop.svg" alt="Things I’ve been making" height="44" /></h2>
-
-<div align="center">
-<img src="./assets/project-motion.svg" alt="Animated overview of Atlas, CourseForge, HireScope, Greetly, Avengers: Doomsday, and the portfolio" />
-</div>
+<h2><img src="./assets/heading-workshop.svg" alt="Pinned repositories" height="44" /></h2>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="./assets/project-atlas.svg" alt="Atlas" height="34" /></h3>
-      <img src="./assets/atlas-motion.svg" width="320" alt="Animated Atlas research network" /><br /><br />
-      <strong>Autonomous ML research, with receipts.</strong><br /><br />
-      A conversational research assistant that discovers datasets, runs analysis and model experiments, and turns measured results into reports.<br /><br />
-      <code>React 19</code> <code>FastAPI</code> <code>scikit-learn</code> <code>PostgreSQL</code> <code>Hugging Face</code><br /><br />
-      <a href="https://github.com/ToshitSai/atlas">Explore Atlas ↗</a>
+      <img src="./assets/profile-repo-motion.svg" width="320" alt="Animated toshitsai profile repository terminal" /><br />
+      <strong><a href="https://github.com/ToshitSai/toshitsai">toshitsai ↗</a></strong><br />
+      Profile design, experiments, and creative coding.
     </td>
     <td width="50%" valign="top">
-      <h3><img src="./assets/project-courseforge.svg" alt="CourseForge AI" height="34" /></h3>
-      <img src="./assets/courseforge-motion.svg" width="320" alt="Animated CourseForge learning path" /><br /><br />
-      <strong>Turn a topic into a learning path.</strong><br /><br />
-      Creates structured learning material, quizzes, and curated video resources from a subject.<br /><br />
-      <code>React</code> <code>Gemini API</code> <code>YouTube API</code><br /><br />
-      <a href="https://github.com/ToshitSai/courseforge-ai">Explore CourseForge ↗</a>
+      <img src="./assets/courseforge-motion.svg" width="320" alt="Animated CourseForge learning path" /><br />
+      <strong><a href="https://github.com/ToshitSai/courseforge-ai">courseforge-ai ↗</a></strong><br />
+      Turns topics into structured learning paths.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="./assets/project-hirescope.svg" alt="HireScope" height="34" /></h3>
-      <img src="./assets/hirescope-motion.svg" width="320" alt="Animated HireScope document scan" /><br /><br />
-      <strong>Make the next step easier to see.</strong><br /><br />
-      Reviews a resume or portfolio against a role and surfaces relevant strengths, gaps, and next steps.<br /><br />
-      <code>Next.js</code> <code>Claude API</code> <code>Puppeteer</code><br /><br />
-      <a href="https://github.com/ToshitSai/job-gem-grader">Explore HireScope ↗</a>
+      <img src="./assets/portfolio-motion.svg" width="320" alt="Animated layered portfolio frames" /><br />
+      <strong><a href="https://github.com/ToshitSai/toshit-portfolio">toshit-portfolio ↗</a></strong><br />
+      Projects, stories, and ways to connect.
     </td>
     <td width="50%" valign="top">
-      <h3><img src="./assets/project-greetly.svg" alt="Greetly" height="34" /></h3>
-      <img src="./assets/greetly-motion.svg" width="320" alt="Animated Greetly typing bubble" /><br /><br />
-      <strong>Make a message sound like you.</strong><br /><br />
-      A personalized message maker with tone controls, accounts, and saved greetings.<br /><br />
-      <code>React</code> <code>Flask</code> <code>Groq API</code><br /><br />
-      <a href="https://github.com/ToshitSai/greetly">Explore Greetly ↗</a>
+      <img src="./assets/hirescope-motion.svg" width="320" alt="Animated job gem grader document scan" /><br />
+      <strong><a href="https://github.com/ToshitSai/job-gem-grader">job-gem-grader ↗</a></strong><br />
+      Resume and role-fit insights.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="./assets/project-doomsday.svg" alt="Avengers: Doomsday" height="32" /></h3>
-      <img src="./assets/doomsday-motion.svg" width="320" alt="Animated orbital scene" /><br /><br />
-      <strong>A little more cinema in the browser.</strong><br /><br />
-      An atmospheric scroll experience with motion and interactive 3D scenes.<br /><br />
-      <code>Next.js</code> <code>Three.js</code> <code>GSAP</code><br /><br />
-      <a href="https://github.com/ToshitSai/Avengers-DoomsDay-">Explore the experience ↗</a>
+      <img src="./assets/toshit-sai-repo-motion.svg" width="320" alt="Animated Toshit-Sai creative orbit" /><br />
+      <strong><a href="https://github.com/ToshitSai/Toshit-Sai">Toshit-Sai ↗</a></strong><br />
+      AI product development and video creation.
     </td>
     <td width="50%" valign="top">
-      <h3><img src="./assets/project-portfolio.svg" alt="Portfolio" height="34" /></h3>
-      <img src="./assets/portfolio-motion.svg" width="320" alt="Animated layered portfolio frames" /><br /><br />
-      <strong>Projects, stories, and ways to connect.</strong><br /><br />
-      An animated home for case studies and the work behind them.<br /><br />
-      <code>TypeScript</code> <code>React</code> <code>Framer Motion</code><br /><br />
-      <a href="https://github.com/ToshitSai/toshit-portfolio">Explore the portfolio ↗</a>
+      <img src="./assets/greetly-motion.svg" width="320" alt="Animated Greetly typing bubble" /><br />
+      <strong><a href="https://github.com/ToshitSai/greetly">greetly ↗</a></strong><br />
+      Personal messages with a human tone.
     </td>
   </tr>
 </table>
+
+<div align="center">
+
+<sub>Also exploring <a href="https://github.com/ToshitSai/atlas">Atlas</a> and <a href="https://github.com/ToshitSai/Avengers-DoomsDay-">Avengers: Doomsday</a>.</sub>
+
+</div>
 
 ---
 

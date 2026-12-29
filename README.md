@@ -6,8 +6,8 @@
 
 <br />
 
-# TOSHIT SAI GALAM
-### <em>AI products with a human point of view.</em>
+<h1><img src="./assets/profile-name.svg" alt="TOSHIT SAI GALAM" height="56" /></h1>
+<h3><img src="./assets/profile-tagline.svg" alt="AI products with a human point of view." height="42" /></h3>
 
 **PRODUCT BUILDER** &nbsp; / &nbsp; **PROMPT ENGINEER** &nbsp; / &nbsp; **CREATIVE TECHNOLOGIST**
 
@@ -33,7 +33,7 @@ I turn ambitious ideas into useful AI tools, thoughtful interfaces, and playful 
 
 </div>
 
-## <code>Useful can still feel delightful.</code>
+<h2><img src="./assets/heading-point.svg" alt="Useful can still feel delightful." height="44" /></h2>
 
 I’m a NIAT student exploring the space where **AI, product design, and creative technology** meet. I like making complex ideas feel approachable, then making the details work in the real world.
 
@@ -70,7 +70,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 
 </div>
 
-## <em>Things I’ve been making</em>
+<h2><img src="./assets/heading-workshop.svg" alt="Things I’ve been making" height="44" /></h2>
 
 <div align="center">
 <img src="./assets/project-motion.svg" alt="Animated overview of Atlas, CourseForge, HireScope, Greetly, Avengers: Doomsday, and the portfolio" />
@@ -79,7 +79,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><code>🔬 Atlas</code></h3>
+      <h3><img src="./assets/project-atlas.svg" alt="Atlas" height="34" /></h3>
       <img src="./assets/atlas-motion.svg" width="320" alt="Animated Atlas research network" /><br /><br />
       <strong>Autonomous ML research, with receipts.</strong><br /><br />
       A conversational research assistant that discovers datasets, runs analysis and model experiments, and turns measured results into reports.<br /><br />
@@ -87,7 +87,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
       <a href="https://github.com/ToshitSai/atlas">Explore Atlas ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3><kbd>🤖 CourseForge AI</kbd></h3>
+      <h3><img src="./assets/project-courseforge.svg" alt="CourseForge AI" height="34" /></h3>
       <img src="./assets/courseforge-motion.svg" width="320" alt="Animated CourseForge learning path" /><br /><br />
       <strong>Turn a topic into a learning path.</strong><br /><br />
       Creates structured learning material, quizzes, and curated video resources from a subject.<br /><br />
@@ -97,7 +97,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><em>🧠 HireScope</em></h3>
+      <h3><img src="./assets/project-hirescope.svg" alt="HireScope" height="34" /></h3>
       <img src="./assets/hirescope-motion.svg" width="320" alt="Animated HireScope document scan" /><br /><br />
       <strong>Make the next step easier to see.</strong><br /><br />
       Reviews a resume or portfolio against a role and surfaces relevant strengths, gaps, and next steps.<br /><br />
@@ -105,7 +105,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
       <a href="https://github.com/ToshitSai/job-gem-grader">Explore HireScope ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3><strong><em>💌 Greetly</em></strong></h3>
+      <h3><img src="./assets/project-greetly.svg" alt="Greetly" height="34" /></h3>
       <img src="./assets/greetly-motion.svg" width="320" alt="Animated Greetly typing bubble" /><br /><br />
       <strong>Make a message sound like you.</strong><br /><br />
       A personalized message maker with tone controls, accounts, and saved greetings.<br /><br />
@@ -115,7 +115,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><samp>🎞️ Avengers: Doomsday</samp></h3>
+      <h3><img src="./assets/project-doomsday.svg" alt="Avengers: Doomsday" height="32" /></h3>
       <img src="./assets/doomsday-motion.svg" width="320" alt="Animated orbital scene" /><br /><br />
       <strong>A little more cinema in the browser.</strong><br /><br />
       An atmospheric scroll experience with motion and interactive 3D scenes.<br /><br />
@@ -123,7 +123,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
       <a href="https://github.com/ToshitSai/Avengers-DoomsDay-">Explore the experience ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3><mark>✨ Portfolio</mark></h3>
+      <h3><img src="./assets/project-portfolio.svg" alt="Portfolio" height="34" /></h3>
       <img src="./assets/portfolio-motion.svg" width="320" alt="Animated layered portfolio frames" /><br /><br />
       <strong>Projects, stories, and ways to connect.</strong><br /><br />
       An animated home for case studies and the work behind them.<br /><br />
@@ -141,7 +141,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 
 </div>
 
-## <strong><em>From a promising idea to a useful thing</em></strong>
+<h2><img src="./assets/heading-build-loop.svg" alt="From a promising idea to a useful thing" height="42" /></h2>
 
 <div align="center">
 <img src="./assets/build-loop-motion.svg" alt="Animated path through notice, prototype, and refine" />
@@ -176,7 +176,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 
 </div>
 
-## <kbd>Tools I reach for</kbd>
+<h2><img src="./assets/heading-toolbelt.svg" alt="Tools I reach for" height="44" /></h2>
 
 <div align="center">
 <img src="./assets/toolbelt-cockpit.svg" alt="Animated creative coding cockpit with a rotating tool core and live code panels" />
@@ -194,7 +194,7 @@ AI product design &nbsp; · &nbsp; prompt and agent workflows &nbsp; · &nbsp; f
 
 **05 / THE HUMAN BIT**
 
-### <mark>Building something thoughtful?</mark>
+<h3><img src="./assets/heading-human.svg" alt="Building something thoughtful?" height="44" /></h3>
 
 <div align="center">
 <img src="./assets/hello-motion.svg" alt="Animated invitation to connect" />

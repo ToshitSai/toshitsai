@@ -70,7 +70,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 
 </div>
 
-<h2><img src="./assets/heading-workshop.svg" alt="Pinned repositories" height="44" /></h2>
+<h2><img src="./assets/heading-pinned.svg" alt="Pinned repositories" height="44" /></h2>
 
 <table>
   <tr>

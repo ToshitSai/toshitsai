@@ -38,7 +38,7 @@ I turn ambitious ideas into useful AI tools, thoughtful interfaces, and playful 
 I’m a NIAT student exploring the space where **AI, product design, and creative technology** meet. I like making complex ideas feel approachable, then making the details work in the real world.
 
 <div align="center">
-<img src="./assets/about-motion.svg" alt="Animated connection between product, AI, and creative technology" />
+<img src="./assets/about-constellation.svg" alt="Animated constellation connecting product, AI, and creative technology" />
 </div>
 
 <table>

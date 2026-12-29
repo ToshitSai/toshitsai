@@ -182,9 +182,6 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 <img src="./assets/toolbelt-motion.svg" alt="Animated creative coding workbench" />
 <br /><br />
 
-<img src="https://skillicons.dev/icons?i=javascript,typescript,python,react,vite,nodejs,flask,git,vercel,threejs&perline=10" alt="JavaScript, TypeScript, Python, React, Vite, Node.js, Flask, Git, Vercel, and Three.js" />
-
-<br /><br />
 
 <strong>Currently curious about</strong><br />
 AI product design &nbsp; · &nbsp; prompt and agent workflows &nbsp; · &nbsp; full-stack prototyping &nbsp; · &nbsp; creative coding

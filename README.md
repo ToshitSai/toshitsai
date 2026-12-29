@@ -25,6 +25,25 @@ I turn ambitious ideas into useful AI tools, thoughtful interfaces, and playful 
 
 </div>
 
+<div align="center">
+
+<img src="./assets/pinned-repos-motion.svg" alt="Six pinned repositories with distinct animations for the profile, CourseForge, portfolio, job gem grader, Toshit-Sai, and Greetly" />
+
+<table>
+  <tr>
+    <td><a href="https://github.com/ToshitSai/toshitsai">toshitsai ↗</a></td>
+    <td><a href="https://github.com/ToshitSai/courseforge-ai">courseforge-ai ↗</a></td>
+    <td><a href="https://github.com/ToshitSai/toshit-portfolio">toshit-portfolio ↗</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ToshitSai/job-gem-grader">job-gem-grader ↗</a></td>
+    <td><a href="https://github.com/ToshitSai/Toshit-Sai">Toshit-Sai ↗</a></td>
+    <td><a href="https://github.com/ToshitSai/greetly">greetly ↗</a></td>
+  </tr>
+</table>
+
+</div>
+
 ---
 
 <div align="center">

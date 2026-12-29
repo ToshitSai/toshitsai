@@ -179,7 +179,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 ## Tools I reach for
 
 <div align="center">
-<img src="./assets/toolbelt-motion.svg" alt="Animated creative coding workbench" />
+<img src="./assets/toolbelt-cockpit.svg" alt="Animated creative coding cockpit with a rotating tool core and live code panels" />
 <br /><br />
 
 

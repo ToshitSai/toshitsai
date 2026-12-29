@@ -54,6 +54,10 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
   </tr>
 </table>
 
+<div align="center">
+<img src="./assets/section-flow.svg" alt="Animated green signal divider" />
+</div>
+
 ---
 
 <div align="center">
@@ -63,6 +67,10 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 </div>
 
 ## Things I’ve been making
+
+<div align="center">
+<img src="./assets/project-motion.svg" alt="Animated overview of Atlas, CourseForge, HireScope, Greetly, Avengers: Doomsday, and the portfolio" />
+</div>
 
 <table>
   <tr>
@@ -125,6 +133,10 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 
 ## From a promising idea to a useful thing
 
+<div align="center">
+<img src="./assets/build-loop-motion.svg" alt="Animated path through notice, prototype, and refine" />
+</div>
+
 <table>
   <tr>
     <td width="33%" valign="top">
@@ -142,6 +154,10 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
   </tr>
 </table>
 
+<div align="center">
+<img src="./assets/section-flow.svg" alt="Animated green signal divider" />
+</div>
+
 ---
 
 <div align="center">
@@ -153,6 +169,8 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 ## Tools I reach for
 
 <div align="center">
+<img src="./assets/section-flow.svg" alt="Animated green signal divider" />
+<br /><br />
 
 <img src="https://skillicons.dev/icons?i=javascript,typescript,python,react,vite,nodejs,flask,git,vercel,threejs&perline=10" alt="JavaScript, TypeScript, Python, React, Vite, Node.js, Flask, Git, Vercel, and Three.js" />
 
@@ -171,7 +189,9 @@ AI product design &nbsp; · &nbsp; prompt and agent workflows &nbsp; · &nbsp; f
 
 ### Building something thoughtful?
 
-I’d be glad to hear about it.
+<div align="center">
+<img src="./assets/hello-motion.svg" alt="Animated invitation to connect" />
+</div>
 
 <a href="https://toshit-portfolio.vercel.app/"><img src="https://img.shields.io/badge/SEE_THE_WORK-portfolio-39D353?style=for-the-badge&labelColor=0d1117" alt="See the portfolio" /></a>
 <a href="https://www.linkedin.com/in/toshit-sai-galam-177788276/"><img src="https://img.shields.io/badge/SAY_HELLO-linkedin-58A6FF?style=for-the-badge&labelColor=0d1117" alt="Say hello on LinkedIn" /></a>

@@ -59,6 +59,25 @@ An animated portfolio for project stories, case studies, and ways to connect.
 
 `TypeScript` · `React` · `Framer Motion`
 
+## How I build
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>01 · Find the signal</strong><br />
+      Start with the real problem, useful evidence, and the people a product should help.
+    </td>
+    <td width="33%" valign="top">
+      <strong>02 · Make it tangible</strong><br />
+      Turn the idea into a working prototype with a clear path from input to outcome.
+    </td>
+    <td width="33%" valign="top">
+      <strong>03 · Sweat the details</strong><br />
+      Refine the interactions, reliability, and visual rhythm until the whole thing feels considered.
+    </td>
+  </tr>
+</table>
+
 ## Tools I reach for
 
 <div align="center">

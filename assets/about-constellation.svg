@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="152" viewBox="0 0 900 152" role="img" aria-labelledby="title desc">
+<title id="title">Product, AI, and creative technology in motion</title>
+<desc id="desc">Three distinct animated idea streams orbit and connect at a bright central product spark.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset=".55" stop-color="#111525"/><stop offset="1" stop-color="#171126"/></linearGradient>
+  <linearGradient id="line" x1="0" x2="1"><stop stop-color="#39d353" stop-opacity=".08"/><stop offset=".5" stop-color="#58a6ff" stop-opacity=".85"/><stop offset="1" stop-color="#bc8cff" stop-opacity=".08"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#39d353" stop-opacity=".34"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect x="1" y="1" width="898" height="150" rx="18" fill="url(#bg)" stroke="#30363d"/>
+<path d="M40 76H860" stroke="url(#line)" stroke-width="1.5" stroke-dasharray="5 8"/>
+<path d="M120 76C235 18 315 18 450 76S665 134 780 76" fill="none" stroke="#39d353" stroke-opacity=".27"/>
+<path d="M120 76C235 134 315 134 450 76S665 18 780 76" fill="none" stroke="#bc8cff" stroke-opacity=".27"/>
+<path d="M120 76H780" fill="none" stroke="#58a6ff" stroke-opacity=".18"/>
+<circle cx="450" cy="76" r="39" fill="url(#glow)" filter="url(#soft)"/>
+<circle cx="450" cy="76" r="25" fill="#0d1117" stroke="#39d353" stroke-width="1.5"/>
+<circle cx="450" cy="76" r="17" fill="#122419" stroke="#58a6ff" stroke-opacity=".85"/>
+<path d="M450 65v22M439 76h22" stroke="#39d353" stroke-width="2" stroke-linecap="round"/>
+<circle cx="450" cy="76" r="3.5" fill="#fff"><animate attributeName="opacity" values=".45;1;.45" dur="2.2s" repeatCount="indefinite"/></circle>
+<g>
+  <rect x="62" y="50" width="136" height="52" rx="12" fill="#0d1117" stroke="#39d353" stroke-opacity=".7"/>
+  <circle cx="82" cy="76" r="9" fill="#122419" stroke="#39d353"/>
+  <path d="M77 76h10M82 71v10" stroke="#39d353" stroke-width="1.5"/>
+  <text x="99" y="73" fill="#c9d1d9" font-family="monospace" font-size="10" letter-spacing="1">PRODUCT</text>
+  <text x="99" y="88" fill="#7d8590" font-family="monospace" font-size="9">make it useful</text>
+</g>
+<g>
+  <rect x="702" y="50" width="136" height="52" rx="12" fill="#0d1117" stroke="#bc8cff" stroke-opacity=".75"/>
+  <circle cx="722" cy="76" r="9" fill="#1b1530" stroke="#bc8cff"/>
+  <path d="M717 76l3 3 7-7" fill="none" stroke="#bc8cff" stroke-width="1.5"/>
+  <text x="739" y="73" fill="#c9d1d9" font-family="monospace" font-size="10" letter-spacing="1">CREATIVE TECH</text>
+  <text x="739" y="88" fill="#7d8590" font-family="monospace" font-size="9">make it memorable</text>
+</g>
+<g>
+  <circle r="5" fill="#39d353"><animateMotion dur="5.5s" repeatCount="indefinite" path="M120 76C235 18 315 18 450 76S665 134 780 76"/></circle>
+  <circle r="4.5" fill="#bc8cff"><animateMotion dur="6.8s" begin="-2s" repeatCount="indefinite" path="M780 76C665 18 585 18 450 76S235 134 120 76"/></circle>
+  <circle r="3.5" fill="#58a6ff"><animateMotion dur="4.5s" begin="-1s" repeatCount="indefinite" path="M120 76H780"/></circle>
+</g>
+<g font-family="monospace" font-size="10" letter-spacing="1">
+  <text x="450" y="27" text-anchor="middle" fill="#58a6ff">AI / HUMAN-CENTERED SYSTEMS</text>
+  <text x="450" y="132" text-anchor="middle" fill="#7d8590">IDEAS CONNECT · PROTOTYPES EVOLVE · DETAILS MATTER</text>
+</g>
+<circle cx="230" cy="34" r="2" fill="#58a6ff"><animate attributeName="opacity" values=".15;1;.15" dur="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="670" cy="118" r="2" fill="#39d353"><animate attributeName="opacity" values="1;.2;1" dur="3.1s" repeatCount="indefinite"/></circle>
+</svg>

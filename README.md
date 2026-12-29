@@ -37,6 +37,10 @@ I turn ambitious ideas into useful AI tools, thoughtful interfaces, and playful 
 
 I’m a NIAT student exploring the space where **AI, product design, and creative technology** meet. I like making complex ideas feel approachable, then making the details work in the real world.
 
+<div align="center">
+<img src="./assets/about-motion.svg" alt="Animated connection between product, AI, and creative technology" />
+</div>
+
 <table>
   <tr>
     <td width="33%" valign="top">
@@ -76,6 +80,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
   <tr>
     <td width="50%" valign="top">
       <h3>🔬 Atlas</h3>
+      <img src="./assets/atlas-motion.svg" width="320" alt="Animated Atlas research network" /><br /><br />
       <strong>Autonomous ML research, with receipts.</strong><br /><br />
       A conversational research assistant that discovers datasets, runs analysis and model experiments, and turns measured results into reports.<br /><br />
       <code>React 19</code> <code>FastAPI</code> <code>scikit-learn</code> <code>PostgreSQL</code> <code>Hugging Face</code><br /><br />
@@ -83,6 +88,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
     </td>
     <td width="50%" valign="top">
       <h3>🤖 CourseForge AI</h3>
+      <img src="./assets/courseforge-motion.svg" width="320" alt="Animated CourseForge learning path" /><br /><br />
       <strong>Turn a topic into a learning path.</strong><br /><br />
       Creates structured learning material, quizzes, and curated video resources from a subject.<br /><br />
       <code>React</code> <code>Gemini API</code> <code>YouTube API</code><br /><br />
@@ -92,6 +98,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 HireScope</h3>
+      <img src="./assets/hirescope-motion.svg" width="320" alt="Animated HireScope document scan" /><br /><br />
       <strong>Make the next step easier to see.</strong><br /><br />
       Reviews a resume or portfolio against a role and surfaces relevant strengths, gaps, and next steps.<br /><br />
       <code>Next.js</code> <code>Claude API</code> <code>Puppeteer</code><br /><br />
@@ -99,6 +106,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
     </td>
     <td width="50%" valign="top">
       <h3>💌 Greetly</h3>
+      <img src="./assets/greetly-motion.svg" width="320" alt="Animated Greetly typing bubble" /><br /><br />
       <strong>Make a message sound like you.</strong><br /><br />
       A personalized message maker with tone controls, accounts, and saved greetings.<br /><br />
       <code>React</code> <code>Flask</code> <code>Groq API</code><br /><br />
@@ -108,6 +116,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
   <tr>
     <td width="50%" valign="top">
       <h3>🎞️ Avengers: Doomsday</h3>
+      <img src="./assets/doomsday-motion.svg" width="320" alt="Animated orbital scene" /><br /><br />
       <strong>A little more cinema in the browser.</strong><br /><br />
       An atmospheric scroll experience with motion and interactive 3D scenes.<br /><br />
       <code>Next.js</code> <code>Three.js</code> <code>GSAP</code><br /><br />
@@ -115,6 +124,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
     </td>
     <td width="50%" valign="top">
       <h3>✨ Portfolio</h3>
+      <img src="./assets/portfolio-motion.svg" width="320" alt="Animated layered portfolio frames" /><br /><br />
       <strong>Projects, stories, and ways to connect.</strong><br /><br />
       An animated home for case studies and the work behind them.<br /><br />
       <code>TypeScript</code> <code>React</code> <code>Framer Motion</code><br /><br />
@@ -169,7 +179,7 @@ I’m a NIAT student exploring the space where **AI, product design, and creativ
 ## Tools I reach for
 
 <div align="center">
-<img src="./assets/section-flow.svg" alt="Animated green signal divider" />
+<img src="./assets/toolbelt-motion.svg" alt="Animated creative coding workbench" />
 <br /><br />
 
 <img src="https://skillicons.dev/icons?i=javascript,typescript,python,react,vite,nodejs,flask,git,vercel,threejs&perline=10" alt="JavaScript, TypeScript, Python, React, Vite, Node.js, Flask, Git, Vercel, and Three.js" />
